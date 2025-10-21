@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">LR5</string>
+
+    <!-- Названия для вкладок навигации -->
+    <string name="title_feedback">Форма</string>
+    <string name="title_testing">Тестирование</string>
+    <string name="title_notifications">Уведомления</string>
+
+    <!-- Моя инфа -->
+    <string name="student_info">Юсупов Дамир, Т-423901</string>
+
+    <!-- Тексты для экрана "Форма" -->
+    <string name="feedback_fio_hint">ФИО</string>
+    <string name="feedback_email_hint">Email</string>
+    <string name="feedback_send_button">Отправить</string>
+    <string name="feedback_dialog_title">Заявка отправлена</string>
+    <string name="feedback_dialog_message">Спасибо, %1$s! Ваша заявка с email %2$s принята.</string>
+    <string name="feedback_dialog_ok">OK</string>
+
+    <!-- Тексты для экрана "Тестирование" -->
+    <string name="testing_question">Какой компонент используется для отображения списка элементов в Android?</string>
+    <string name="testing_open_quiz_button">Ответить</string>
+    <string name="testing_dialog_title">Выберите правильный ответ</string>
+    <string name="testing_toast_correct">Правильно!</string>
+    <string name="testing_toast_incorrect">Неправильно, попробуйте еще раз.</string>
+
+    <!-- Тексты для экрана "Уведомления" -->
+    <string name="notifications_button_text">Отправить Push</string>
+    <string name="notification_channel_name">Default Channel</string>
+    <string name="notification_channel_description">Channel for app notifications</string>
+    <string name="notification_title">Информация о студенте</string>
+
+    <string name="notification_permission_denied">Отказ предоставления разрешения отправки уведомлений.</string>
+</resources>
